@@ -1,0 +1,19 @@
+{
+	"name": "srt-diff",
+	"version": "1.0.0",
+	"description": "SRT Time Difference Calculator",
+	"main": "./bin/srtd.js",
+	"bin": {
+		"srtd": "./bin/srtd.js"
+	},
+	"scripts": {
+		"test": "node bin/srtd.js"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"type": "module",
+	"dependencies": {
+		"@inquirer/prompts": "^7.8.0"
+	}
+}
